@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/IanHeinrich/pocket-flashcards/actions/workflows/ci.yml/badge.svg)](https://github.com/IanHeinrich/pocket-flashcards/actions/workflows/ci.yml)
 
+**Status:** feature-complete. It does what it was built to do, so expect only small fixes.
+
 A flashcard app that keeps your cards on your own device. Decks are plain Markdown files, so you
 can write them by hand or have an AI write them, and once it's installed it works offline.
 
